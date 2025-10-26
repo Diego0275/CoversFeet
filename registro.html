@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/cabecera.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css">
+</head>
+<body>
+   <form action="RecibirReg.php" method="post">
+   <h1 class="animate__animated animate__backInLeft">Registro</h1>
+   <p>Nombre <input type="text" placeholder="ingrese su nombre" name="nombre"></p>
+   <p>Apellido <input type="text" placeholder="ingrese su apellido" name="apellido"></p>
+   <p>Nombre de usuario <input type="text" placeholder="ingrese un nombre de usuario" name="user"></p>
+   <p>Fecha de nacimiento <input type="date" name="fechanac"></p>
+   <p>Contraseña <input type="password" placeholder="ingrese su contraseña" name="pass"></p>
+   <input type="submit" name="enviar" value="Ingresar">
+   </form>
+   <button><a href="login.html">Regresar</a></button>
+</body>
+</html>
